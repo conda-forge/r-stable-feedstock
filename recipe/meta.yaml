@@ -3,7 +3,7 @@
 
 package:
   name: r-stable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2d2d265523ef5f10069ed9f51336e24fb2abb0ba04c3e9d02caae98994fc4be9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
